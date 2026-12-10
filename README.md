@@ -24,7 +24,7 @@ Soy una persona curiosa, perseverante y comprometida con el aprendizaje continuo
 
 ## 🎓 Formación
 
-- 🎓 **Tecnólogo en Desarrollo de Software** — Campuslands
+- 🎓 **Tecnico laboral en Desarrollo de Software** — Campuslands
 - 🎓 **Técnico en Sistemas** — Inprosistemas
 
 ---
